@@ -1,0 +1,13 @@
+{
+  "network": "studionet",
+  "chainId": "61999",
+  "contractName": "VulnTriage",
+  "contractPath": "contracts/VulnTriage.py",
+  "contractAddress": "0x37ceC0E610374B65Fd37760546473818c69baFd3",
+  "deployerAddress": "0x6A6916cFe543A8eCA9fC62981C407d4eB997D775",
+  "deploymentTransactionHash": "0x6feaafb7d962be9b92c8398b7eadcd9e73738037969681911c6f5290d96f420f",
+  "runnerVersion": "v0.2.16",
+  "runnerHash": "1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
+  "status": "DEPLOYED_AND_VERIFIED",
+  "lastVerifiedAt": "2026-12-20T10:35:00+07:00"
+}

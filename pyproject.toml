@@ -1,0 +1,14 @@
+[project]
+name = "vulntriage-project"
+version = "0.1.0"
+description = "VulnTriage: Decentralized Security Disclosure & Severity Adjudication Platform on GenLayer"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest>=8.0.0",
+    "genvm-linter>=0.11.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
