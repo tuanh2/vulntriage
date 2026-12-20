@@ -11,6 +11,7 @@ A complete **GenLayer Project** combining an Intelligent Contract (`VulnTriage.p
 | **Deployer Address** | `0x6A6916cFe543A8eCA9fC62981C407d4eB997D775` |
 | **Deploy Tx Hash** | `0x6feaafb7d962be9b92c8398b7eadcd9e73738037969681911c6f5290d96f420f` |
 | **Consensus Status** | `ACCEPTED` |
+| **Live App (Vercel)** | `https://vulntriage-project.vercel.app` |
 
 ## Local Verification
 
