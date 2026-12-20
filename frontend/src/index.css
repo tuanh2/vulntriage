@@ -2,8 +2,70 @@
 @tailwind components;
 @tailwind utilities;
 
-html, body {
+:root {
+  --aurora-rose: #FFE3E8;
+  --aurora-lavender: #E7D6FF;
+  --aurora-periwinkle: #C6CFFF;
+  --aurora-sky: #8EB7FF;
+  --bg-obsidian: #090A0F;
+  --bg-surface: #11131D;
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html,
+body {
   overflow-x: hidden;
-  background-color: #020617;
-  color: #f1f5f9;
+  background-color: var(--bg-obsidian);
+  color: #f8fafc;
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: "Exo 2", "Space Grotesk", sans-serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Aurora Blend atmospheric mesh */
+.aurora-mesh {
+  background:
+    radial-gradient(60% 55% at 15% 10%, rgba(255, 227, 232, 0.14) 0%, transparent 65%),
+    radial-gradient(50% 50% at 85% 12%, rgba(142, 183, 255, 0.16) 0%, transparent 65%),
+    radial-gradient(45% 45% at 50% 35%, rgba(231, 214, 255, 0.10) 0%, transparent 70%);
+}
+
+.aurora-pill-gradient {
+  background: linear-gradient(120deg, #FFE3E8 0%, #E7D6FF 35%, #C6CFFF 68%, #8EB7FF 100%);
+}
+
+.aurora-border {
+  border-color: rgba(198, 207, 255, 0.18);
+}
+
+/* Lenticular optical ridges overlay */
+.lenticular-ridges {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 2px,
+    rgba(0, 0, 0, 0.12) 2px,
+    rgba(0, 0, 0, 0.12) 4px
+  );
+}
+
+/* Emil Kowalski tactile button press */
+.btn-tactile {
+  transition: transform 160ms var(--ease-out-expo), filter 160ms ease, border-color 160ms ease;
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-tactile:active:not(:disabled) {
+    transform: none;
+  }
 }
